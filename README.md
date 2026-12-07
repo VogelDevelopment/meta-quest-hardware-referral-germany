@@ -12,6 +12,8 @@ Setting up your first **Meta Quest 3 or Quest 3S**? This guide helps you use a h
 
 [English guide](#english-guide) · [Deutsche Anleitung](#deutsche-anleitung) · [Official sources](#official-sources)
 
+<a href="https://www.meta.com/referrals/link/Unrealancer/"><img src="assets/quest-cash-social-preview.jpg" width="640" alt="Unrealancer Quest 3 / 3S hardware referral: €30 Quest Cash offer for your first games. Eligibility and offer shown by Meta apply."></a>
+
 ## English guide
 
 ### What is this link for?
